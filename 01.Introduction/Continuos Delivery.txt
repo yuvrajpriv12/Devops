@@ -1,0 +1,23 @@
+// Continuous Delivery vs Continuous Deployment - Yuvraj Way
+
+✅ Continuous Delivery:
+- Code is automatically built, tested, and sent to staging/pre-prod.
+- But final deployment to production is done **manually** (you press the deploy button).
+- Safer choice for big companies or sensitive apps.
+
+🚀 Continuous Deployment:
+- Code is built, tested, and **automatically deployed** to production without manual steps.
+- No human approval needed if tests pass.
+- Used by fast-moving teams/startups for faster updates.
+
+🧠 Common in both:
+- CI pipelines test code first.
+- Only clean & tested code goes forward.
+
+
+in one-liner terms:
+CI = Constantly test + verify new code.
+CD (Delivery) = Auto-tested code, but manual deploy.
+CD (Deployment) = Auto-tested and auto-deployed to production.
+
+https://aws.amazon.com/devops/continuous-delivery/

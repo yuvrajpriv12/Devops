@@ -1,0 +1,51 @@
+DevOps is a combination of Development (Dev) and Operations (Ops) practices that aim to automate, collaborate, and streamline the process of building, testing, and releasing software.
+
+✨ Core Goals:
+Faster delivery of features
+More reliable software
+Less manual effort
+Better collaboration between Dev & Ops teams
+
+⚙️ DevOps Lifecycle (Phases):
+Plan → Requirement gathering, ticketing (Jira)
+Develop → Write code (Git, GitHub)
+Build → Compile (Maven, Gradle)
+Test → Automated testing (JUnit, Selenium)
+Release → Prepare for deployment (CI/CD)
+Deploy → Push to production (Docker, Kubernetes)
+Operate → Monitor app (Prometheus, Grafana)
+Monitor → Feedback loop to improve
+
+| Stage   | Tool Examples                  |
+| ------- | ------------------------------ |
+| Plan    | Jira, Trello                   |
+| Code    | Git, GitHub                    |
+| Build   | Jenkins, Maven                 |
+| Test    | Selenium, JUnit                |
+| Release | GitHub Actions, CircleCI       |
+| Deploy  | Docker, Kubernetes             |
+| Operate | AWS, Azure, GCP                |
+| Monitor | Prometheus, Grafana, ELK Stack |
+
+
+// DevOps - Yuvraj Style
+
+DevOps = Dev (developers) + Ops (infrastructure people) = Teamwork 💪
+
+Old way:
+→ Devs wrote code → threw it to Ops → "It worked on my machine!"
+
+New way (DevOps):
+→ Devs + Ops work together.
+→ Code is written, tested, and deployed automatically.
+→ Faster releases, fewer bugs, happy users 😊
+
+Main idea: Build > Test > Deploy → On repeat. Automatically.
+
+CI/CD pipelines, Docker, GitHub Actions — all are part of this game.
+
+Think of it like: 
+→ Coding + Automation + Servers + Monitoring = DevOps 🛠️
+
+Goal = Deliver cool features faster, with fewer "bhool chook maaf" moments 😅
+

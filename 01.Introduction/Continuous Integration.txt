@@ -1,0 +1,27 @@
+🔧 What is Continuous Integration (CI)?
+Continuous Integration (CI) is a software development practice where developers frequently merge their code changes into a shared repository, usually multiple times a day.
+Each merge triggers an automated build and test process to detect bugs early.
+
+💡 Why use CI?
+Imagine 10 developers working on the same project.
+
+ Without CI:
+-Their code might conflict.
+Bugs might be discovered late.
+-Integration becomes painful.
+
+
+With CI:
+Everyone commits code to the same repo.
+Every commit is automatically built and tested.
+Errors are caught early, not at the end.
+
+// Continuous Integration (CI) - Easy Terms
+1. CI means devs push code often (daily/multiple times).
+2. Every push triggers auto-build and test.
+3. Helps catch bugs early, avoid conflicts.
+4. No more "it works on my machine" excuses 😅
+5. Popular tools: GitHub Actions, Jenkins, GitLab CI.
+6. CI saves time in debugging and improves team workflow.
+
+https://aws.amazon.com/devops/continuous-integration/

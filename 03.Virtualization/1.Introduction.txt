@@ -1,0 +1,32 @@
+# Virtualization - Yuvraj Way
+
+Virtualization means creating virtual versions of hardware, OS, or apps instead of using physical resources. 
+It lets you run multiple operating systems or environments on a single machine.
+
+Benefits:
+- Better resource usage
+- Isolated testing environments
+- Fast deployment and scaling
+
+Key Concepts:
+- Host vs Guest
+- Hypervisor (Type 1 & Type 2)
+- Used in cloud, DevOps, and testing
+
+Lightweight alternative: Docker (OS-level virtualization)
+
+# Key Concepts of Virtualization
+
+1. Host vs Guest
+   - Host: Physical machine (your real computer)
+   - Guest: Virtual machine (created inside host)
+
+2. Hypervisor
+   - Type 1: Bare metal (directly on hardware) — fast, used in data centers
+   - Type 2: Installed on OS — for personal/local use
+
+3. Applications
+   - Cloud: AWS runs VMs on servers
+   - DevOps: Used in CI/CD pipelines
+   - Testing: Run multiple OS versions for QA/dev
+
